@@ -1,1 +1,1 @@
-Welcome to the 2.1Archive wiki!
+This is a repository meant to Archive all 2.1 assets, specifically all the textures in the game
